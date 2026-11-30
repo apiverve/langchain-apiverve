@@ -5,7 +5,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](https://opensource.org/licenses/MIT)
 [![LangChain](https://img.shields.io/badge/LangChain-Integration-blue)](https://python.langchain.com/)
 
-**LangChain integration for [APIVerve](https://apiverve.com)** - Access 406+ utility APIs for AI agents and LLM applications.
+**LangChain integration for [APIVerve](https://apiverve.com)** - Access 420+ utility APIs for AI agents and LLM applications.
 
 Build powerful AI agents with access to validation, conversion, generation, analysis, and lookup APIs.
 
@@ -13,8 +13,8 @@ Build powerful AI agents with access to validation, conversion, generation, anal
 
 ## Features
 
-- **406+ APIs** - Email validation, DNS lookup, IP geolocation, QR codes, currency conversion, and more
-- **29 Categories** - Text Processing, Data Generation, Games, Entertainment, Calendar, and more
+- **420+ APIs** - Email validation, DNS lookup, IP geolocation, QR codes, currency conversion, and more
+- **28 Categories** - Text Processing, Data Generation, Games, Entertainment, Calendar, and more
 - **LangChain Native** - Works with any LangChain agent or chain
 - **Type Safe** - Full Pydantic schemas for inputs and outputs
 - **Async Support** - Both sync and async API calls
@@ -136,20 +136,20 @@ asyncio.run(main())
 
 ## Available APIs
 
-APIVerve provides 406+ APIs across 29 categories:
+APIVerve provides 420+ APIs across 28 categories:
 
 | Category | APIs | Examples |
 |----------|------|----------|
 | **Text Processing** | 45 | Acronym Expander, Anagram Detector, Antonym Finder |
 | **Data Generation** | 32 | Acronym Generator, Baby Name Generator, Barcode Generator |
-| **Games** | 21 | Acrostic Puzzle Generator, Anagram Puzzle Generator, Card Deck Shuffler |
-| **Entertainment** | 26 | Advice Generator, Bucket List, Charades Generator |
+| **Games** | 20 | Acrostic Puzzle Generator, Anagram Puzzle Generator, Card Deck Shuffler |
+| **Entertainment** | 29 | Advice Generator, Birth Chart, Bucket List |
 | **Calendar** | 5 | Age Calculator, Date Calculator, Liturgical Calendar |
 | **Transportation** | 13 | Aircraft Types, Airline Lookup, Airport Code Converter |
 | **Weather** | 9 | Air Quality, Worldwide Earthquakes, Marine Weather |
-| **AI/Computer Vision** | 7 | Article Ideas Generator, Code Detector, Image Caption |
+| **Science** | 10 | Animal Lookup, Exoplanets, Julian Day Calculator |
+| **AI/Computer Vision** | 8 | Article Ideas Generator, Audio Transcription, Code Detector |
 | **Data Conversion** | 33 | ASCII85 Encoder, Base64 Encoder/Decoder, Color Converter |
-| **Data Lookup** | 19 | ASN Lookup, Bible, Country Calling Code |
 
 [Browse all APIs →](https://apiverve.com/marketplace)
 
