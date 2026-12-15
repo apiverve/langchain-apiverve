@@ -1,7 +1,7 @@
 """
 LangChain integration for APIVerve.
 
-Dynamically loads 420+ utility APIs including validation, conversion,
+Dynamically loads 438+ utility APIs including validation, conversion,
 generation, analysis, and lookup tools for AI agents.
 
 Schemas are fetched from APIVerve at initialization and cached in memory
@@ -10,7 +10,7 @@ for the lifetime of the process.
 Example:
     >>> from langchain_apiverve import APIVerveToolkit
     >>> toolkit = APIVerveToolkit(api_key="your-api-key")
-    >>> tools = toolkit.get_tools()  # All 420+ tools with proper schemas!
+    >>> tools = toolkit.get_tools()  # All 438+ tools with proper schemas!
     >>> # Use tools with any LangChain agent
 
 For more information, see: https://docs.apiverve.com
@@ -19,7 +19,7 @@ For more information, see: https://docs.apiverve.com
 from langchain_apiverve.toolkit import APIVerveToolkit, DynamicAPIVerveTool, load_api_schemas
 from langchain_apiverve.client import APIVerveClient, APIVerveError
 
-__version__ = "0.2.6"
+__version__ = "0.2.7"
 
 __all__ = [
     "APIVerveToolkit",
